@@ -144,7 +144,7 @@ def prepare_data(music_directory: PathLike, access_token: str | None = None) -> 
 			if artist not in origins:
 				print(artist)
 				origin = lookup_origin(artist)
-				print(origin)
+				print('\t', origin)
 				if origin:
 					origins[artist] = origin
 				else:
