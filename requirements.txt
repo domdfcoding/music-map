@@ -4,7 +4,7 @@ consolekit>=1.13.0
 dom-toml>=2.3.0
 domdf-folium-tools>=0.1.0b34
 domdf-python-tools>=3.10.0
-folium>=0.20.0
+folium<1,>=0.20.0
 folium-map-search @ git+https://github.com/domdfcoding/folium-map-search
 folium-reset-control @ git+https://github.com/domdfcoding/folium-reset-control
 folium-zoom-state>=0.1.0
