@@ -92,8 +92,10 @@ def prepare_data(music_directory: PathLike, access_token: str | None = None) -> 
 		config: dict[str, Any] = dom_toml.load(music_dir_or_config)
 		access_token = access_token or config.get("access_token")
 		music_dir = PathPlus(config.get("music_directory", '.')).expanduser()
+		artist_map = config.get("artist_map", {})
 	else:
 		music_dir = music_dir_or_config
+		artist_map = {}
 
 	if not access_token:
 		raise click.UsageError("No Wikidata access token provided")
@@ -137,7 +139,9 @@ def prepare_data(music_directory: PathLike, access_token: str | None = None) -> 
 	with open("problems.txt", 'w', encoding="UTF-8") as fp:
 
 		for artist in iter_artists(music_dir):
-			if artist in {"James Morrison", "Alan Walker", "Oscar"}:
+			original_artist_name = artist
+			artist = artist_map.get(artist, artist)
+			if artist in {"Alan Walker", "Oscar"}:
 				# TODO: need special handling
 				continue
 
@@ -146,7 +150,7 @@ def prepare_data(music_directory: PathLike, access_token: str | None = None) -> 
 				origin = lookup_origin(artist)
 				print('\t', origin)
 				if origin:
-					origins[artist] = origin
+					origins[original_artist_name] = origin
 				else:
 					fp.write(artist + '\n')
 					fp.flush()

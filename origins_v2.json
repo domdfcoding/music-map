@@ -2891,5 +2891,203 @@
     ],
     "link": "https://en.wikipedia.org/wiki/Ian_Noe",
     "origin_link": "https://en.wikipedia.org/wiki/Beattyville,_Kentucky"
+  },
+  "Half Man Half Biscuit": {
+    "name": "Half Man Half Biscuit",
+    "id": "Q834084",
+    "location": "Birkenhead",
+    "coordinates": [
+      53.383333333333,
+      -3.0166666666667
+    ],
+    "link": "https://en.wikipedia.org/wiki/Half_Man_Half_Biscuit",
+    "origin_link": "https://en.wikipedia.org/wiki/Birkenhead"
+  },
+  "Hilary James": {
+    "name": "Hilary James",
+    "id": "Q5760996",
+    "location": "Stoke-on-Trent",
+    "coordinates": [
+      53,
+      -2.1833333333333
+    ],
+    "link": "https://en.wikipedia.org/wiki/Hilary_James",
+    "origin_link": "https://en.wikipedia.org/wiki/Stoke-on-Trent"
+  },
+  "Percival Schuttenbach": {
+    "name": "Percival Schuttenbach",
+    "id": "Q11815622",
+    "location": "Lubin",
+    "coordinates": [
+      51.4,
+      16.2
+    ],
+    "link": "https://en.wikipedia.org/wiki/Percival_(band)",
+    "origin_link": "https://en.wikipedia.org/wiki/Lubin"
+  },
+  "Katie Pruitt": {
+    "name": "Katie Pruitt",
+    "id": "Q86475154",
+    "location": "Atlanta",
+    "coordinates": [
+      33.754444444444445,
+      -84.38972222222222
+    ],
+    "link": "https://en.wikipedia.org/wiki/Katie_Pruitt",
+    "origin_link": "https://en.wikipedia.org/wiki/Atlanta"
+  },
+  "Pulp": {
+    "name": "Pulp",
+    "id": "Q504464",
+    "location": "Sheffield",
+    "coordinates": [
+      53.380833333333335,
+      -1.4702777777777778
+    ],
+    "link": "https://en.wikipedia.org/wiki/Pulp_(band)",
+    "origin_link": "https://en.wikipedia.org/wiki/Sheffield"
+  },
+  "Sixpence None the Richer": {
+    "name": "Sixpence None the Richer",
+    "id": "Q1056973",
+    "location": "New Braunfels",
+    "coordinates": [
+      29.7,
+      -98.116666666667
+    ],
+    "link": "https://en.wikipedia.org/wiki/Sixpence_None_the_Richer",
+    "origin_link": "https://en.wikipedia.org/wiki/New_Braunfels,_Texas"
+  },
+  "The Proclaimers": {
+    "name": "The Proclaimers",
+    "id": "Q289622",
+    "location": "Auchtermuchty",
+    "coordinates": [
+      56.2898,
+      -3.23745
+    ],
+    "link": "https://en.wikipedia.org/wiki/The_Proclaimers",
+    "origin_link": "https://en.wikipedia.org/wiki/Auchtermuchty"
+  },
+  "Manfred Mann": {
+    "name": "Manfred Mann",
+    "id": "Q2583577",
+    "location": "Johannesburg",
+    "coordinates": [
+      -26.204361111111,
+      28.041638888889
+    ],
+    "link": "https://en.wikipedia.org/wiki/Manfred_Mann_(musician)",
+    "origin_link": "https://en.wikipedia.org/wiki/Johannesburg"
+  },
+  "The Scaffold": {
+    "name": "The Scaffold",
+    "id": "Q462943",
+    "location": "Liverpool",
+    "coordinates": [
+      53.407222222222224,
+      -2.9916666666666667
+    ],
+    "link": "https://en.wikipedia.org/wiki/The_Scaffold",
+    "origin_link": "https://en.wikipedia.org/wiki/Liverpool"
+  },
+  "Scaffold": {
+    "name": "The Scaffold",
+    "id": "Q462943",
+    "location": "Liverpool",
+    "coordinates": [
+      53.407222222222224,
+      -2.9916666666666667
+    ],
+    "link": "https://en.wikipedia.org/wiki/The_Scaffold",
+    "origin_link": "https://en.wikipedia.org/wiki/Liverpool"
+  },
+  "Lindisfarne": {
+    "name": "Lindisfarne",
+    "id": "Q1454359",
+    "location": "Newcastle upon Tyne",
+    "coordinates": [
+      54.977777777778,
+      -1.6133333333333
+    ],
+    "link": "https://en.wikipedia.org/wiki/Lindisfarne_(band)",
+    "origin_link": "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne"
+  },
+  "Mikolai Stroinski": {
+    "name": "Mikolai Stroinski",
+    "id": "Q19005837",
+    "location": "Nairobi",
+    "coordinates": [
+      -1.2863888888889,
+      36.817222222222
+    ],
+    "link": "https://en.wikipedia.org/wiki/Mikolai_Stroinski",
+    "origin_link": "https://en.wikipedia.org/wiki/Nairobi"
+  },
+  "David Essex": {
+    "name": "David Essex",
+    "id": "Q951726",
+    "location": "Plaistow",
+    "coordinates": [
+      51.5243,
+      0.0245
+    ],
+    "link": "https://en.wikipedia.org/wiki/David_Essex",
+    "origin_link": "https://en.wikipedia.org/wiki/Plaistow,_Newham"
+  },
+  "Percival": {
+    "name": "Percival Schuttenbach",
+    "id": "Q11815622",
+    "location": "Lubin",
+    "coordinates": [
+      51.4,
+      16.2
+    ],
+    "link": "https://en.wikipedia.org/wiki/Percival_(band)",
+    "origin_link": "https://en.wikipedia.org/wiki/Lubin"
+  },
+  "Florence + The Machine": {
+    "name": "Florence + the Machine",
+    "id": "Q217360",
+    "location": "London",
+    "coordinates": [
+      51.507222222222,
+      -0.1275
+    ],
+    "link": "https://en.wikipedia.org/wiki/Florence_and_the_Machine",
+    "origin_link": "https://en.wikipedia.org/wiki/London"
+  },
+  "florence road": {
+    "name": "Florence Road",
+    "id": "Q135748859",
+    "location": "Bray",
+    "coordinates": [
+      53.201388888888886,
+      -6.110833333333334
+    ],
+    "link": "https://en.wikipedia.org/wiki/Florence_Road",
+    "origin_link": "https://en.wikipedia.org/wiki/Bray,_County_Wicklow"
+  },
+  "Ashley Hutchings": {
+    "name": "Ashley Hutchings",
+    "id": "Q725884",
+    "location": "London",
+    "coordinates": [
+      51.507222222222,
+      -0.1275
+    ],
+    "link": "https://en.wikipedia.org/wiki/Ashley_Hutchings",
+    "origin_link": "https://en.wikipedia.org/wiki/London"
+  },
+  "James Morrison": {
+    "name": "James Morrison",
+    "id": "Q316301",
+    "location": "Rugby",
+    "coordinates": [
+      52.37,
+      -1.26
+    ],
+    "link": "https://en.wikipedia.org/wiki/James_Morrison_(singer)",
+    "origin_link": "https://en.wikipedia.org/wiki/Rugby,_Warwickshire"
   }
 }
